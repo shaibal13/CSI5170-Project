@@ -1,0 +1,8 @@
+# Python 3.10
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+torch            # install the CUDA build from https://pytorch.org for GPU steps
+transformers     # use a recent version: the code calls from_pretrained(..., dtype=...)
